@@ -1,1 +1,15 @@
-
+#EXTM3U
+#EXT-X-VERSION:5
+#EXT-X-TARGETDURATION:6
+#EXT-X-MEDIA-SEQUENCE:57
+#EXT-X-INDEPENDENT-SEGMENTS
+#EXTINF:6,
+https://571561.gvideo.io/videos/571561_zeZWTHKd3AWSz8pr/segment-57-s0q3576v1-v1-a1.ts
+#EXTINF:6,
+https://571561.gvideo.io/videos/571561_zeZWTHKd3AWSz8pr/segment-58-s0q3576v1-v1-a1.ts
+#EXTINF:6,
+https://571561.gvideo.io/videos/571561_zeZWTHKd3AWSz8pr/segment-59-s0q3576v1-v1-a1.ts
+#EXTINF:6,
+https://571561.gvideo.io/videos/571561_zeZWTHKd3AWSz8pr/segment-60-s0q3576v1-v1-a1.ts
+#EXTINF:6,
+https://571561.gvideo.io/videos/571561_zeZWTHKd3AWSz8pr/segment-61-s0q3576v1-v1-a1.ts
